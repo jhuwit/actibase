@@ -1,7 +1,7 @@
 Type: Package
 Package: actibase
 Title: Baseline Functions for Actigraphy and Activity Processing and Analysis
-Version: 0.8.0
+Version: 0.9.0
 Authors@R: c(
     person(given = "John",
            family = "Muschelli",
@@ -35,6 +35,6 @@ Imports:
     vctrs
 URL: https://github.com/jhuwit/actibase, https://jhuwit.github.io/actibase/
 BugReports: https://github.com/jhuwit/actibase/issues
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.1
 Config/testthat/edition: 3
 VignetteBuilder: knitr

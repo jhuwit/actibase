@@ -22,6 +22,7 @@ test_that("basic helper utilities behave as expected", {
 })
 
 test_that("tzoffset_to_tz handles supported offsets", {
+  expect_true("tzoffset_to_tz" %in% getNamespaceExports("actibase"))
   expect_equal(tzoffset_to_tz("+00:00"), "Etc/GMT0")
   # Etc/GMT zones use the inverted sign convention
   expect_equal(tzoffset_to_tz("-05:00"), "Etc/GMT+5")
@@ -174,8 +175,14 @@ test_that("sorting and zero filling preserve order and transformations", {
   sorted <- actibase:::sort_time_df(unsorted, prefix = "test")
   expect_equal(sorted$time, sort(unsorted$time))
   expect_equal(attr(sorted, "transformations"), "test:sorted_by_time")
+  expect_true(attr(sorted, "unsorted_time"))
 
-  expect_identical(actibase:::sort_time_df(data.frame(X = 1:2)), data.frame(X = 1:2))
+  no_time <- data.frame(X = 1:2)
+  attr(no_time, "unsorted_time") <- FALSE
+  expect_identical(actibase:::sort_time_df(data.frame(X = 1:2)), no_time)
+
+  already_sorted <- actibase:::sort_time_df(unsorted[order(unsorted$time), ])
+  expect_false(attr(already_sorted, "unsorted_time"))
 
   expect_warning({filled <- acti_fill_zeros(unsorted)}, "unsorted")
   expect_equal(filled$X, c(1, 1, 2))
@@ -237,6 +244,7 @@ test_that("leading-zero removal drops only the initial all-zero rows", {
   expected <- data[3:4, ]
   expected$all_zero <- c(FALSE, TRUE)
   attr(expected, "transformations") <- "acti_remove_leading_zeros:removed_leading_zeros"
+  attr(expected, "unsorted_time") <- FALSE
 
   trimmed <- acti_remove_leading_zeros(data)
   expect_identical(trimmed, expected)

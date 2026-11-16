@@ -35,7 +35,7 @@
 #'
 #' @note The `"aseconds"` fallback for `output = "character"` relies on the
 #' absolute-unit rounding that [lubridate::floor_date()] has supported since
-#' lubridate 1.9.0.
+#' `lubridate` 1.9.0.
 #' @export
 #'
 #' @examples

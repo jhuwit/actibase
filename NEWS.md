@@ -1,3 +1,12 @@
+# actibase 0.9.0
+
+* `tzoffset_to_tz()` is now exported.  It converts UTC offsets such as
+  `"-05:00"` to fixed-offset `Etc/GMT` time zones (`"Etc/GMT+5"`).  'actiread'
+  (>= 0.9.1) re-exports this function instead of keeping its own copy.
+* `acti_fill_zeros()` and `acti_remove_leading_zeros()` now set a logical
+  `unsorted_time` attribute on their output, recording whether the input times
+  were unsorted before they were sorted.
+
 # actibase 0.8.0
 
 * New `acti_standardize_epoch()` (and `acti_standardise_epoch()`) converts
