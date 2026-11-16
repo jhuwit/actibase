@@ -1,5 +1,17 @@
 # Changelog
 
+## actibase 0.9.0
+
+- [`tzoffset_to_tz()`](https://jhuwit.github.io/actibase/reference/tzoffset_to_tz.md)
+  is now exported. It converts UTC offsets such as `"-05:00"` to
+  fixed-offset `Etc/GMT` time zones (`"Etc/GMT+5"`). ‘actiread’ (\>=
+  0.9.1) re-exports this function instead of keeping its own copy.
+- [`acti_fill_zeros()`](https://jhuwit.github.io/actibase/reference/acti_fill_zeros.md)
+  and
+  [`acti_remove_leading_zeros()`](https://jhuwit.github.io/actibase/reference/acti_fill_zeros.md)
+  now set a logical `unsorted_time` attribute on their output, recording
+  whether the input times were unsorted before they were sorted.
+
 ## actibase 0.8.0
 
 CRAN release: 2026-10-21
@@ -17,9 +29,10 @@ CRAN release: 2026-10-21
   `floor_date()` supports the absolute units (`"90 aseconds"`) that
   [`acti_standardize_epoch()`](https://jhuwit.github.io/actibase/reference/acti_standardize_epoch.md)
   can return.
-- The internal `tzoffset_to_tz()` now uses the correct inverted
-  `Etc/GMT` sign convention (`"-05:00"` is `"Etc/GMT+5"`), matching
-  actiread.
+- The internal
+  [`tzoffset_to_tz()`](https://jhuwit.github.io/actibase/reference/tzoffset_to_tz.md)
+  now uses the correct inverted `Etc/GMT` sign convention (`"-05:00"` is
+  `"Etc/GMT+5"`), matching actiread.
 - [`acti_flag_interval_jump()`](https://jhuwit.github.io/actibase/reference/acti_flag_spike.md)
   now defaults to `verbose = TRUE`.
 - [`flag_qc_all()`](https://jhuwit.github.io/actibase/reference/acti_flag_qc.md)
