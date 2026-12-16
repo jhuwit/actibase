@@ -61,7 +61,7 @@ unit (e.g. \code{60} seconds) or a string that can be passed to
 \note{
 The \code{"aseconds"} fallback for \code{output = "character"} relies on the
 absolute-unit rounding that \code{\link[lubridate:floor_date]{lubridate::floor_date()}} has supported since
-lubridate 1.9.0.
+\code{lubridate} 1.9.0.
 }
 \examples{
 acti_standardize_epoch(60)
