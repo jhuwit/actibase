@@ -1,3 +1,12 @@
+# actibase 0.10.0
+
+* New example datasets `acti_count_data` (40 minutes of ActiGraph counts
+  computed from `acti_raw_data`) and `acti_minute_data` (seven days of
+  minute-level counts with a wear indicator, from Chadwell et al. 2019).
+  They were in 'actimetrics' and 'actiplot'; keeping them here lets any
+  activerse package use them without depending on another activerse
+  package.
+
 # actibase 0.9.0
 
 * `tzoffset_to_tz()` is now exported.  It converts UTC offsets such as
