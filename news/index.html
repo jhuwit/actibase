@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">actibase</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.9.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.10.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -37,7 +37,11 @@
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="0.9.0" id="actibase-090">actibase 0.9.0<a class="anchor" aria-label="anchor" href="#actibase-090"></a></h2>
+<h2 class="pkg-version" data-toc-text="0.10.0" id="actibase-0100">actibase 0.10.0<a class="anchor" aria-label="anchor" href="#actibase-0100"></a></h2>
+<ul><li>New example datasets <code>acti_count_data</code> (40 minutes of ActiGraph counts computed from <code>acti_raw_data</code>) and <code>acti_minute_data</code> (seven days of minute-level counts with a wear indicator, from Chadwell et al. 2019). They were in ‘actimetrics’ and ‘actiplot’; keeping them here lets any activerse package use them without depending on another activerse package.</li>
+</ul></div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.9.0" id="actibase-090">actibase 0.9.0<a class="anchor" aria-label="anchor" href="#actibase-090"></a></h2><p class="text-muted">CRAN release: 2026-11-16</p>
 <ul><li>
 <code><a href="../reference/tzoffset_to_tz.html">tzoffset_to_tz()</a></code> is now exported. It converts UTC offsets such as <code>"-05:00"</code> to fixed-offset <code>Etc/GMT</code> time zones (<code>"Etc/GMT+5"</code>). ‘actiread’ (&gt;= 0.9.1) re-exports this function instead of keeping its own copy.</li>
 <li>

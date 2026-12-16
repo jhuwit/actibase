@@ -6,6 +6,7 @@
 <url><loc>https://jhuwit.github.io/actibase/authors.html</loc></url>
 <url><loc>https://jhuwit.github.io/actibase/index.html</loc></url>
 <url><loc>https://jhuwit.github.io/actibase/news/index.html</loc></url>
+<url><loc>https://jhuwit.github.io/actibase/reference/acti_count_data.html</loc></url>
 <url><loc>https://jhuwit.github.io/actibase/reference/acti_day_index.html</loc></url>
 <url><loc>https://jhuwit.github.io/actibase/reference/acti_day_start.html</loc></url>
 <url><loc>https://jhuwit.github.io/actibase/reference/acti_fill_zeros.html</loc></url>
@@ -17,6 +18,7 @@
 <url><loc>https://jhuwit.github.io/actibase/reference/acti_flag_repeated_samples.html</loc></url>
 <url><loc>https://jhuwit.github.io/actibase/reference/acti_flag_spike.html</loc></url>
 <url><loc>https://jhuwit.github.io/actibase/reference/acti_hms_to_minute.html</loc></url>
+<url><loc>https://jhuwit.github.io/actibase/reference/acti_minute_data.html</loc></url>
 <url><loc>https://jhuwit.github.io/actibase/reference/acti_minute_to_hms.html</loc></url>
 <url><loc>https://jhuwit.github.io/actibase/reference/acti_raw_data.html</loc></url>
 <url><loc>https://jhuwit.github.io/actibase/reference/acti_repeat_time_of_day.html</loc></url>

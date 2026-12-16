@@ -79,7 +79,7 @@ A numeric value or a single string.
 The `"aseconds"` fallback for `output = "character"` relies on the
 absolute-unit rounding that
 [`lubridate::floor_date()`](https://lubridate.tidyverse.org/reference/round_date.html)
-has supported since lubridate 1.9.0.
+has supported since `lubridate` 1.9.0.
 
 ## Examples
 

@@ -100,6 +100,9 @@ Americans Independence Center (OAIC) Pepper Center grant.
 
 ## All functions
 
+- [`acti_count_data`](https://jhuwit.github.io/actibase/reference/acti_count_data.md)
+  : Example minute-level activity count data
+
 - [`acti_day_index()`](https://jhuwit.github.io/actibase/reference/acti_day_index.md)
   : Calculate a Baseline-Relative Activity-Day Index
 
@@ -146,6 +149,9 @@ Americans Independence Center (OAIC) Pepper Center grant.
 
 - [`acti_hms_to_minute()`](https://jhuwit.github.io/actibase/reference/acti_hms_to_minute.md)
   : Convert an HMS Time to a Minute Index
+
+- [`acti_minute_data`](https://jhuwit.github.io/actibase/reference/acti_minute_data.md)
+  : Seven days of minute-level accelerometer counts
 
 - [`acti_minute_to_hms()`](https://jhuwit.github.io/actibase/reference/acti_minute_to_hms.md)
   : Convert a Minute Index to an HMS Time
